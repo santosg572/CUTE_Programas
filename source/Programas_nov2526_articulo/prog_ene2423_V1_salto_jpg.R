@@ -8,9 +8,9 @@ source('SalvaGrafica.R')
 source('funciones_M.R')
 
    
-beta1 =.2
+beta1 =.1
 delta1 = .3
-epsilon1 = .3
+epsilon1 = .4
 
 del = .001
 x2 = 60
@@ -53,9 +53,9 @@ DWP =  param[3,m]
 kk =   param[4,m]
 
 
-A1 <<- .4
-B1 <<- .42
-C1 <<- .19
+A1 <<- .3
+B1 <<- .2
+C1 <<- .07
 
 fig        = 'fig_'
 prefijo = paste('fac_','TETA', TETA,'_A1', A1, '_B1', B1, '_C1', C1, '_dwx1_',DWX1,'_dwx2_', DWX2,'_dwp_',DWP,':b', beta1,'d', delta1,'e',epsilon1, sep='')

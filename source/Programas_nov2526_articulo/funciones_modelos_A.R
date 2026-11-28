@@ -41,7 +41,8 @@ funX_ART2_chamba <- function(x=0,u=0){
 # ni = 0.2; w = 0.1; k = 0.3
 # ni = 0.1; w = 0.2; k = 0.3
 # ni = 0.3; w = 0.2; k = 0.5
- ni = 0.3; w = 0.4; k = 0.1
+# ni = 0.3; w = 0.4; k = 0.1 el ultimo que tenia
+ni = 0.4; w = 0.5; k = 0.6
 
     y1 = x[1]*( ni - beta1*x[2] - delta1*x[3] - A1 *u[1])
     y2 = x[2]*( w - beta1*x[1] - epsilon1*x[3] - B1 *u[2])
